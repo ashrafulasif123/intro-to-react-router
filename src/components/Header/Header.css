@@ -1,0 +1,12 @@
+nav a{
+    margin-right: 5px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+nav a.active{
+    text-decoration: underline;
+    
+}
+
+
